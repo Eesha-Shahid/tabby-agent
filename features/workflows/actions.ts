@@ -2,13 +2,13 @@
 "use server"
 
 import { auth } from "@clerk/nextjs/server"
-import { tasks } from "@trigger.dev/sdk"
+import { runs, tasks } from "@trigger.dev/sdk"
 import { revalidatePath } from "next/cache"
 import { redirect } from "next/navigation"
-import type { helloWorldTask } from "@/trigger/example"
 import { liveblocks } from "@/lib/liveblocks"
 import { createWorkflow, deleteWorkflow, saveWorkflowGraph } from "@/features/workflows/data"
 import { WorkflowGraph } from "@/lib/db/schema"
+import { runWorkflowTask } from "./tasks/run-workflow"
 
 export async function createWorkflowAction(name: string) {
   const { orgId } = await auth()
@@ -58,9 +58,11 @@ export async function runWorkflowAction({
 
   await saveWorkflowGraph({ orgId, id, graph })
 
-  const handle = await tasks.trigger<typeof helloWorldTask>("hello-world", {
-    message: "Hello from right-sidebar"
-  })
+  const handle = await tasks.trigger<typeof runWorkflowTask>(
+    "run-workflow",
+    { workflowId: id, orgId },
+    { tags: [`workflow:${id}`] }
+  )
 
   return handle
 }
