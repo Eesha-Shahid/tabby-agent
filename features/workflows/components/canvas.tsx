@@ -9,9 +9,11 @@ import {
   type ColorMode,
   type Edge,
   NodeTypes,
+  Panel,
 } from "@xyflow/react"
 import { useLiveblocksFlow, Cursors } from "@liveblocks/react-flow"
 import { StepNode } from "@/features/workflows/components/step-node"
+import { AvatarStack } from "@liveblocks/react-ui";
 import type { StepNodeType } from "@/features/workflows/nodes/node-registry"
 import "@xyflow/react/dist/style.css"
 import "@liveblocks/react-ui/styles.css"
@@ -91,6 +93,9 @@ export function Canvas() {
       >
         <Controls />
         <Cursors />
+        <Panel position="top-right">
+          <AvatarStack />
+        </Panel>
       </ReactFlow>
     </div>
   )
