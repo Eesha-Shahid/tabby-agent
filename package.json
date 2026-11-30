@@ -42,6 +42,7 @@
     "drizzle-kit": "^0.31.10",
     "drizzle-orm": "^0.45.2",
     "embla-carousel-react": "^8.6.0",
+    "hls.js": "^1.6.16",
     "input-otp": "^1.5.0",
     "lucide-react": "^1.55.0",
     "next": "16.4.0",
