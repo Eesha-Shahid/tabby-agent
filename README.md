@@ -227,6 +227,5 @@ The toolbar, inspector, and run engine pick it up automatically.
 
 ## Troubleshooting
 
-- **`NeonDbError: Error connecting to database: TypeError: fetch failed`** / **`UND_ERR_CONNECT_TIMEOUT`**: the app can't reach Neon over HTTPS. This is a network problem (common on mobile hotspots), not a code bug. Try another network or a VPN such as Cloudflare WARP, or create the Neon project in a region closer to you.
 - **Run starts but nothing happens**: make sure `npx trigger.dev@latest dev` is running.
 - **Emails only reach your own address**: emails are sent from `onboarding@resend.dev`, Resend's test sender, which can only send to your Resend account's email. Verify a domain in Resend and update `features/workflows/nodes/send-email.ts` to send elsewhere.
