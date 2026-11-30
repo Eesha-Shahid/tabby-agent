@@ -107,7 +107,7 @@ export function LogsPanel({
   selected,
   onSelect,
 }: {
-  selected: StepSelection | null
+  selected: ConsoleSelection | null
   onSelect: (selection: ConsoleSelection) =>  void
 }) {
   const runs = useConsoleRuns()
@@ -141,7 +141,7 @@ export function LogsPanel({
               onSelect={onSelect}
             />
           ))}
-
+          
           {/* A recording only exists once the run has finished — its session id
               is present and it's no longer live. */}
           {run.browserbaseSessionId && !run.isLive && (
