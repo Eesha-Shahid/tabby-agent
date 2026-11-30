@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1008" viewBox="0 0 1200 1008" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b33"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity="0.06"/></pattern>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.4"/></filter>
+    <marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#7c87b8"/></marker>
+    <marker id="v" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#a78bfa"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#22c55e"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#f87171"/></marker>
+  </defs>
+  <rect width="1200" height="1008" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="1008" rx="16" fill="url(#dots)"/>
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#fff">What happens when you click Run</text>
+  <text x="40" y="78" font-size="14" fill="#8f9ac0">From the button press to a finished run and its session replay</text>
+<path d="M110 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M300 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M490 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M680 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M870 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M1080 160 V978" stroke="#2c355c" stroke-width="2" stroke-dasharray="2 6"/>
+<rect x="26.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(38.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#64748b"/><circle cx="16" cy="12" r="4.5" fill="#fff"/><path d="M8 24 c1.5-7 14.5-7 16 0z" fill="#fff"/></g>
+<text x="76.0" y="135" font-size="13" font-weight="600" fill="#fff">Your team</text>
+<rect x="216.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(228.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#3b82f6"/><g stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="8" height="8" rx="2"/><rect x="18" y="18" width="8" height="8" rx="2"/><path d="M14 10 h4 v8"/></g></g>
+<text x="266.0" y="135" font-size="13" font-weight="600" fill="#fff">Canvas</text>
+<rect x="260" y="574" width="880" height="258" rx="12" fill="#a78bfa" fill-opacity="0.06" stroke="#a78bfa" stroke-opacity="0.45" stroke-dasharray="6 6"/>
+<rect x="406.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(418.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#6366f1"/><path d="M18 5 l-8 13 h7 l-2 9 8-13 h-7z" fill="#fff"/></g>
+<text x="456.0" y="135" font-size="13" font-weight="600" fill="#fff">runWorkflowAction</text>
+<rect x="596.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(608.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#10b981"/><g stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="9" rx="8" ry="3"/><path d="M8 9 v14 c0 4 16 4 16 0 v-14"/><path d="M8 16 c0 4 16 4 16 0"/></g></g>
+<text x="646.0" y="135" font-size="13" font-weight="600" fill="#fff">Neon Postgres</text>
+<rect x="786.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(798.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#22c55e"/><path d="M12 8 l12 8 -12 8z" fill="#fff"/></g>
+<text x="836.0" y="135" font-size="13" font-weight="600" fill="#fff">run-workflow task</text>
+<rect x="996.0" y="104" width="168" height="52" rx="12" fill="#1c2340" stroke="#2c355c" filter="url(#sh)"/>
+<g transform="translate(1008.0,116) scale(0.875)"><rect width="32" height="32" rx="8" fill="#f97316"/><g stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="8"/><path d="M8 16 h16 M16 8 c-4 4.5 -4 11.5 0 16 M16 8 c4 4.5 4 11.5 0 16"/></g></g>
+<text x="1046.0" y="135" font-size="13" font-weight="600" fill="#fff">Browserbase</text>
+<path d="M122 196 H296" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="164.95" y="169" width="80.1" height="20" rx="10" fill="#121833"/>
+<text x="205.0" y="183" text-anchor="middle" font-size="13" fill="#d6dcf0">Click Run</text>
+<circle cx="110" cy="196" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="110" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">1</text>
+<path d="M300 228 h34 a10 10 0 0 1 10 10 v4 a10 10 0 0 1 -10 10 h-30" fill="none" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="356" y="245" font-size="13" fill="#d6dcf0">validateGraph()</text>
+<circle cx="300" cy="228" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="300" y="232" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">2</text>
+<path d="M312 288 H486" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="320.45" y="261" width="149.1" height="20" rx="10" fill="#121833"/>
+<text x="395.0" y="275" text-anchor="middle" font-size="13" fill="#d6dcf0">graph + workflow id</text>
+<circle cx="300" cy="288" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="300" y="292" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">3</text>
+<path d="M502 328 H676" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="541.5" y="301" width="87.0" height="20" rx="10" fill="#121833"/>
+<text x="585.0" y="315" text-anchor="middle" font-size="13" fill="#d6dcf0">save graph</text>
+<circle cx="490" cy="328" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="490" y="332" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">4</text>
+<path d="M502 368 H866" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="602.0" y="341" width="156.0" height="20" rx="10" fill="#121833"/>
+<text x="680.0" y="355" text-anchor="middle" font-size="13" fill="#d6dcf0">trigger run-workflow</text>
+<circle cx="490" cy="368" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="490" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">5</text>
+<path d="M478 408 H304" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="351.5" y="381" width="87.0" height="20" rx="10" fill="#121833"/>
+<text x="395.0" y="395" text-anchor="middle" font-size="13" fill="#d4c8ff">run handle</text>
+<circle cx="490" cy="408" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="490" y="412" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">6</text>
+<path d="M858 448 H684" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="710.8" y="421" width="128.4" height="20" rx="10" fill="#121833"/>
+<text x="775.0" y="435" text-anchor="middle" font-size="13" fill="#d6dcf0">load saved graph</text>
+<circle cx="870" cy="448" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="870" y="452" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">7</text>
+<path d="M870 480 h34 a10 10 0 0 1 10 10 v4 a10 10 0 0 1 -10 10 h-30" fill="none" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="926" y="497" font-size="13" fill="#d6dcf0">sort connected nodes</text>
+<circle cx="870" cy="480" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="870" y="484" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">8</text>
+<path d="M858 540 H304" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="513.9" y="513" width="142.2" height="20" rx="10" fill="#121833"/>
+<text x="585.0" y="527" text-anchor="middle" font-size="13" fill="#d4c8ff">all steps: pending</text>
+<circle cx="870" cy="540" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="870" y="544" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">9</text>
+<path d="M858 628 H304" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="531.15" y="601" width="107.7" height="20" rx="10" fill="#121833"/>
+<text x="585.0" y="615" text-anchor="middle" font-size="13" fill="#d4c8ff">step: running</text>
+<circle cx="870" cy="628" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="870" y="632" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">10</text>
+<path d="M870 660 h34 a10 10 0 0 1 10 10 v4 a10 10 0 0 1 -10 10 h-30" fill="none" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<text x="926" y="677" font-size="13" fill="#d6dcf0">fill {{ }} placeholders</text>
+<circle cx="870" cy="660" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="870" y="664" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">11</text>
+<path d="M882 720 H1076" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="859.05" y="693" width="231.9" height="20" rx="10" fill="#121833"/>
+<text x="975.0" y="707" text-anchor="middle" font-size="13" fill="#d6dcf0">act · extract · observe · agent</text>
+<circle cx="870" cy="720" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="870" y="724" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">12</text>
+<path d="M1068 760 H874" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="945.3" y="733" width="59.400000000000006" height="20" rx="10" fill="#121833"/>
+<text x="975.0" y="747" text-anchor="middle" font-size="13" fill="#d4c8ff">output</text>
+<circle cx="1080" cy="760" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="1080" y="764" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">13</text>
+<path d="M858 800 H304" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="472.5" y="773" width="225.0" height="20" rx="10" fill="#121833"/>
+<text x="585.0" y="787" text-anchor="middle" font-size="13" fill="#d4c8ff">step: done + output + duration</text>
+<circle cx="870" cy="800" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="870" y="804" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">14</text>
+<rect x="257.0" y="581" width="178" height="22" rx="11" fill="#2a2550"/><text x="346" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#d4c8ff">for each node, in order</text>
+<path d="M882 858 H1076" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="921.15" y="831" width="107.7" height="20" rx="10" fill="#121833"/>
+<text x="975.0" y="845" text-anchor="middle" font-size="13" fill="#d6dcf0">close session</text>
+<circle cx="870" cy="858" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="870" y="862" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">15</text>
+<path d="M858 898 H304" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/>
+<rect x="472.5" y="871" width="225.0" height="20" rx="10" fill="#121833"/>
+<text x="585.0" y="885" text-anchor="middle" font-size="13" fill="#d4c8ff">steps + Browserbase session id</text>
+<circle cx="870" cy="898" r="10" fill="#0b1020" stroke="#a78bfa"/><text x="870" y="902" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">16</text>
+<path d="M312 938 H1076" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="594.75" y="911" width="190.5" height="20" rx="10" fill="#121833"/>
+<text x="690.0" y="925" text-anchor="middle" font-size="13" fill="#d6dcf0">load session replay (Pro)</text>
+<circle cx="300" cy="938" r="10" fill="#0b1020" stroke="#7c87b8"/><text x="300" y="942" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">17</text>
+<path d="M880 60 h30" stroke="#7c87b8" stroke-width="2" marker-end="url(#a)"/><text x="920" y="64" font-size="12" fill="#8f9ac0">call / request</text>
+<path d="M1020 60 h30" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#v)"/><text x="1060" y="64" font-size="12" fill="#8f9ac0">result / live update</text>
+</svg>

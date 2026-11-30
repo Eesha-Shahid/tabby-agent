@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#94a3b8" fill-opacity="0.35"/>
+    </pattern>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="430" rx="14" fill="#f8fafc"/>
+  <rect width="1200" height="430" rx="14" fill="url(#dots)"/>
+
+  <text x="40" y="48" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Example: email me today's top Hacker News stories</text>
+  <text x="40" y="74" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">Each step's output can be pulled into later steps with {{ nodeId.path }} placeholders.</text>
+
+  <!-- edges -->
+  <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M220 200 H262"/>
+    <path d="M512 200 H554"/>
+    <path d="M824 200 H866"/>
+  </g>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" filter="url(#sh)">
+    <!-- Start -->
+    <rect x="40" y="172" rx="10" width="180" height="56" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="54" y="186" rx="6" width="28" height="28" fill="#3b82f6"/>
+    <path d="M63 193 l11 7 -11 7z" fill="#fff"/>
+    <text x="94" y="205" font-size="15" font-weight="600" fill="#0f172a">Start</text>
+
+    <!-- Open URL -->
+    <rect x="264" y="160" rx="10" width="248" height="80" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="278" y="174" rx="6" width="28" height="28" fill="#10b981"/>
+    <circle cx="292" cy="188" r="7.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <path d="M284.5 188 h15 M292 180.5 c-3.5 4 -3.5 11 0 15 M292 180.5 c3.5 4 3.5 11 0 15" stroke="#fff" stroke-width="1.4" fill="none"/>
+    <text x="318" y="193" font-size="15" font-weight="600" fill="#0f172a">Open URL 1</text>
+    <text x="278" y="224" font-size="13" fill="#475569" font-family="ui-monospace, Menlo, Consolas, monospace">news.ycombinator.com</text>
+
+    <!-- Extract -->
+    <rect x="556" y="160" rx="10" width="268" height="80" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="570" y="174" rx="6" width="28" height="28" fill="#f59e0b"/>
+    <path d="M577 182 h14 M577 188 h14 M577 194 h9" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <text x="610" y="193" font-size="15" font-weight="600" fill="#0f172a">Extract 1</text>
+    <text x="570" y="224" font-size="13" fill="#475569">"Extract the top 5 story titles"</text>
+
+    <!-- Send Email -->
+    <rect x="868" y="160" rx="10" width="292" height="80" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="882" y="174" rx="6" width="28" height="28" fill="#14b8a6"/>
+    <rect x="888" y="182" width="16" height="12" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <path d="M888 183 l8 6 8 -6" stroke="#fff" stroke-width="1.6" fill="none"/>
+    <text x="922" y="193" font-size="15" font-weight="600" fill="#0f172a">Send Email 1</text>
+    <text x="882" y="224" font-size="13" fill="#475569" font-family="ui-monospace, Menlo, Consolas, monospace">body: {{ &lt;extract-id&gt;.extraction }}</text>
+  </g>
+
+  <!-- Outputs strip -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+    <text x="40" y="296" font-size="13" font-weight="700" fill="#334155">Outputs</text>
+    <g fill="#475569">
+      <rect x="264" y="280" rx="6" width="248" height="58" fill="#ecfdf5" stroke="#a7f3d0"/>
+      <text x="276" y="302" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#065f46">url, title</text>
+      <text x="276" y="324" fill="#047857">"Hacker News"</text>
+
+      <rect x="556" y="280" rx="6" width="268" height="58" fill="#fffbeb" stroke="#fde68a"/>
+      <text x="568" y="302" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#92400e">extraction</text>
+      <text x="568" y="324" fill="#b45309">["Story A", "Story B", ...]</text>
+
+      <rect x="868" y="280" rx="6" width="292" height="58" fill="#f0fdfa" stroke="#99f6e4"/>
+      <text x="880" y="302" font-family="ui-monospace, Menlo, Consolas, monospace" fill="#115e59">id</text>
+      <text x="880" y="324" fill="#0f766e">Resend email ID</text>
+    </g>
+    <!-- data flow arrow -->
+    <path d="M824 309 C 848 309, 846 262, 880 246" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arrow)"/>
+    <text x="556" y="372" fill="#b45309" font-size="13">The extraction is placed into the email body when the workflow runs.</text>
+  </g>
+</svg>

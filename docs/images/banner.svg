@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#151b33"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#dots)"/>
+
+  <!-- Title -->
+  <text x="80" y="170" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Tabby Agent</text>
+  <text x="82" y="218" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#a5b0d0">Build AI browser-automation workflows visually.</text>
+  <text x="82" y="252" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#a5b0d0">Collaborate live. Run them in the cloud.</text>
+
+  <!-- Tags -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="80" y="292" rx="13" width="96" height="26" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="128" y="310" text-anchor="middle" fill="#d6dcf0">Next.js 16</text>
+    <rect x="186" y="292" rx="13" width="96" height="26" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="234" y="310" text-anchor="middle" fill="#d6dcf0">Stagehand</text>
+    <rect x="292" y="292" rx="13" width="96" height="26" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="340" y="310" text-anchor="middle" fill="#d6dcf0">Trigger.dev</text>
+    <rect x="398" y="292" rx="13" width="96" height="26" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="446" y="310" text-anchor="middle" fill="#d6dcf0">Liveblocks</text>
+  </g>
+
+  <!-- Mini workflow -->
+  <g fill="none" stroke="#56608a" stroke-width="2">
+    <path d="M870 110 C 870 140, 950 140, 950 170"/>
+    <path d="M950 214 C 950 244, 1030 244, 1030 274"/>
+    <path d="M1030 318 C 1030 340, 1110 330, 1110 350" stroke-dasharray="4 5"/>
+  </g>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" filter="url(#shadow)">
+    <!-- Start -->
+    <rect x="780" y="66" rx="10" width="180" height="44" fill="#1c2340" stroke="#2c355c"/>
+    <rect x="792" y="76" rx="6" width="24" height="24" fill="#3b82f6"/>
+    <path d="M800 82 l9 6 -9 6z" fill="#fff"/>
+    <text x="828" y="94" fill="#ffffff">Start</text>
+
+    <!-- Open URL -->
+    <rect x="860" y="170" rx="10" width="180" height="44" fill="#1c2340" stroke="#2c355c"/>
+    <rect x="872" y="180" rx="6" width="24" height="24" fill="#10b981"/>
+    <circle cx="884" cy="192" r="6.5" fill="none" stroke="#fff" stroke-width="1.8"/>
+    <path d="M877.5 192 h13 M884 185.5 c-3 3.5 -3 9.5 0 13 M884 185.5 c3 3.5 3 9.5 0 13" stroke="#fff" stroke-width="1.4" fill="none"/>
+    <text x="908" y="198" fill="#ffffff">Open URL</text>
+
+    <!-- Extract -->
+    <rect x="940" y="274" rx="10" width="180" height="44" fill="#1c2340" stroke="#2c355c"/>
+    <rect x="952" y="284" rx="6" width="24" height="24" fill="#f59e0b"/>
+    <path d="M958 291 h12 M958 296 h12 M958 301 h8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <text x="988" y="302" fill="#ffffff">Extract</text>
+  </g>
+
+  <!-- Status chips -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <circle cx="944" cy="88" r="7" fill="#22c55e"/>
+    <path d="M940.5 88 l2.5 2.5 4.5 -5" stroke="#fff" stroke-width="1.8" fill="none"/>
+    <circle cx="1024" cy="192" r="7" fill="#22c55e"/>
+    <path d="M1020.5 192 l2.5 2.5 4.5 -5" stroke="#fff" stroke-width="1.8" fill="none"/>
+    <circle cx="1104" cy="296" r="7" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="11 33"/>
+  </g>
+</svg>
